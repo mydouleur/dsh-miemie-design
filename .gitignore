@@ -1,0 +1,10 @@
+# Extracted from the installed DeepSeek Harness and OpenDesign at build time.
+# Never committed.
+tools/standard.patch.yml
+
+# Local backups taken before risky repacks.
+.backup/
+
+node_modules/
+*.log
+.DS_Store

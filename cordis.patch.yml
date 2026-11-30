@@ -1,0 +1,11 @@
+# Bundle patch for Miemie Design.
+#
+# Inserts one host-plugin row. On load it links `skills/miemie-design` into the user skill
+# root (`<dsh home>/skills`), which every session scans, so the skill appears as
+# `/miemie-design` in all sessions without touching any agent preset.
+#
+# It deliberately does not patch `skill-filesystem`: presets carry their own copy of that
+# row, and a profile-level override would not reach the sessions that matter.
+- insert:
+    - id: miemie-design
+      name: 'dsh-miemie-design'

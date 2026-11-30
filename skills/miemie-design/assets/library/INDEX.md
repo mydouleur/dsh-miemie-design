@@ -1,0 +1,176 @@
+# Skill library
+
+OpenDesign skills copied into this bundle. This file is an index, not a skill:
+read the skill you need at `assets/library/<id>/SKILL.md` (and its side files in the same folder).
+
+| id | what it does |
+|---|---|
+| `ad-creative` | Generate and iterate ad creative including headlines, descriptions, and primary text. Useful for paid social and search ad iteration. |
+| `after-hours-editorial-template` | Luxury dark-editorial HyperFrames template for three-page cinematic storyboards, inspired by haute couture title cards and magazine chapter spreads… |
+| `agent-browser` | Browser automation CLI for AI agents. Use when the user needs to inspect, test, or automate browser behavior: navigating pages, filling forms, clic… |
+| `ai-music-album` | Full-lifecycle AI music album production — concept, lyric drafting, track sequencing, and export. Useful for indie album experiments and brand soun… |
+| `algorithmic-art` | Create generative art using p5.js with seeded randomness so every render is reproducible. Useful for procedural posters, motion-style stills, and a… |
+| `animate` | Implement purposeful interface animations: easing, springs, interruption, exits, and reduced motion. Use on existing components or an accepted UI b… |
+| `apple-hig` | Apple Human Interface Guidelines as 14 agent skills covering platforms, foundations, components, patterns, inputs, and technologies for iOS, macOS,… |
+| `article-magazine` | Huashu / huashu-md-html-inspired magazine article layout for turning Markdown or notes into a polished long-form HTML essay. |
+| `artifacts-builder` | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn… |
+| `brainstorming` | Transform rough ideas into fully-formed designs through structured questioning and alternative exploration. Useful early in concept work. |
+| `brand-extract` | Extract a complete Brand Kit from a live website by driving the in-app browser. Use when a brand-extraction project opens with a site in the Browse… |
+| `brand-guidelines` | Apply Anthropic's official brand colors and typography to artifacts for consistent visual identity and professional design standards. A reference f… |
+| `brandkit` | Premium brand-kit image generation skill for creating high-end brand-guidelines boards, logo systems, identity decks, and visual-world presentation… |
+| `brutalist-skill` | Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type scale contrast, utilitarian c… |
+| `canvas-design` | Create beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters, illustrations, and static pieces. |
+| `card-twitter` | Twitter quote or data card designed to pair with a post. |
+| `card-xiaohongshu` | Xiaohongshu-style knowledge cards, arranged as a swipeable multi-card carousel. |
+| `chat-motion-overlay` | Generate configurable chat motion overlays from a transcript or screenshot, including plain bubble scenes, app-style chat containers, optional devi… |
+| `color-expert` | Color science expert skill with 286K words of reference material covering OKLCH/OKLAB, palette generation, accessibility/contrast, color naming, pi… |
+| `competitive-ads-extractor` | Extract and analyze competitors' ads from ad libraries to understand messaging and creative approaches that resonate. |
+| `copywriting` | Write and rewrite marketing copy for landing pages, homepages, and ads. Useful as a copy chief partner during launches. |
+| `creative-director` | AI creative director with recursive self-assessment: 20+ methodologies (SIT, TRIZ, Bisociation, SCAMPER, Synectics), 3-axis evaluation calibrated a… |
+| `d3-visualization` | Teaches the agent to produce D3 charts and interactive data visualizations. A comprehensive D3.js skill with examples across chart types and techni… |
+| `data-report` | Turns CSV, Excel, or JSON data into a polished visual report page. |
+| `deck-guizang-editorial` | Editorial magazine meets e-ink: 10 layouts and 5 palettes (Ink, Indigo Porcelain, Forest Ink, Kraft Paper, Dune). |
+| `deck-open-slide-canvas` | Locked 1920x1080 canvas deck with React component-level free composition, not bound to a fixed template. |
+| `deck-swiss-international` | 16-column grid, one saturated accent, and 22 locked layouts (Klein Blue, Lemon, Mint, Safety Orange). |
+| `design-brief` | Parse a structured design brief written in I-Lang protocol format into a concrete design spec. Eliminates ambiguity from vague requests like \"make… |
+| `design-consultation` | Build a complete design system from scratch with creative risks and realistic product mockups. Useful for kickoff workshops and brand-from-zero work. |
+| `design-md` | Create and manage DESIGN.md files. Useful for capturing design direction, tokens, and visual rules in a single source of truth. |
+| `design-review` | Designer Who Codes: visual audit then fixes with atomic commits and before/after screenshots. Useful for tightening shipped UI before launch. |
+| `digits-fintech-swiss-template` | Swiss-grid fintech deck template in black / warm paper / neon-lime contrast. Use when users ask for premium data-story slides with strict modular l… |
+| `doc` | Read, create, and edit .docx documents with formatting and layout fidelity via OpenAI's document skill. |
+| `doc-kami-parchment` | Warm parchment canvas (#f5f4ed), monochrome ink-blue accent (#1B365D), one serif family, and editorial-grade typography. |
+| `docx` | Create, edit, and analyze Word documents with tracked changes, comments, and formatting. Useful for design briefs, copy docs, and review-ready deli… |
+| `domain-name-brainstormer` | Generate creative domain name ideas and check availability across multiple TLDs including .com, .io, .dev, and .ai. |
+| `ecommerce-image-workflow` | Reference-product ecommerce image workflow for generating a compact set of product-faithful main, feature, and lifestyle images from real product r… |
+| `editorial-burgundy-principles-template` | Editorial studio deck template in burgundy / blush / muted-gold palette. Use when users ask for premium manifesto or culture slides with pill tags,… |
+| `emil-design-eng` | This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible details that make software fee… |
+| `emilkowalski-motion` | Motion-design follow-up skill inspired by Emil Kowalski's animation guidance. Use after an interface exists to add tasteful micro-interactions, sta… |
+| `enhance-prompt` | Improve prompts with design specs and UI/UX vocabulary. Useful for design-to-code workflows and clarifying requests for visual output. |
+| `export-download-debugging` | Diagnose and fix browser, preview, or Electron export/download failures, especially image export issues involving Save As, Blob/Data URLs, the File… |
+| `fal-3d` | Generate 3D models from text or images via fal.ai. Useful for game assets, AR previews, product mockups, and concept sculpting. |
+| `fal-generate` | Generate images and videos using fal.ai AI models. Production-grade catalogue covering Flux, SDXL, ideogram, and other community-hosted endpoints. |
+| `fal-image-edit` | AI-powered image editing with style transfer, background removal, object removal, and inpainting via fal.ai hosted models. |
+| `fal-kling-o3` | Generate images and videos with Kling O3 — Kling's most powerful model family — via fal.ai. |
+| `fal-lip-sync` | Create talking head videos and lip sync audio to video via fal.ai. Useful for explainer avatars, multilingual dubbing previews, and social cuts. |
+| `fal-realtime` | Real-time and streaming AI image generation via fal.ai. Suited for moodboard exploration, draft variations, and rapid creative iteration. |
+| `fal-restore` | Restore and fix image quality — deblur, denoise, fix faces, and restore old documents using fal.ai's hosted restoration models. |
+| `fal-train` | Train custom AI models (LoRA) on fal.ai for personalized image generation tailored to a brand, character, or style. |
+| `fal-tryon` | Virtual try-on — see how clothes look on a person via fal.ai's hosted try-on models. Useful for ecommerce, lookbooks, and styling experiments. |
+| `fal-upscale` | Upscale and enhance image and video resolution using AI super-resolution models hosted on fal.ai. |
+| `fal-video-edit` | Edit existing videos using AI — remix style, upscale, remove background, and add audio via fal.ai's hosted video models. |
+| `fal-vision` | Analyze images — segment objects, detect, run OCR, describe, and answer visual questions via fal.ai vision models. |
+| `faq-page` | A Frequently Asked Questions (FAQ) page with collapsible accordion sections, search functionality, and category filtering. Use when the brief asks… |
+| `field-notes-editorial-template` | Editorial \"Field Notes\" report template with soft paper background, serif hero typography, rounded pastel insight cards, and a retention chart pa… |
+| `figma-code-connect-components` | Connect Figma design components to code components using Code Connect so design-system updates flow into the codebase automatically. |
+| `figma-create-design-system-rules` | Generate project-specific design system rules for Figma-to-code workflows. Useful for capturing tokens, naming, and lint rules in one source. |
+| `figma-create-new-file` | Create a new blank Figma Design or FigJam file. Useful as the first step in scripted design-system or workshop workflows. |
+| `figma-generate-design` | Build or update screens in Figma from code or description using design system components. Translate app pages into Figma using design tokens. |
+| `figma-generate-library` | Build or update a professional-grade design system library in Figma from a codebase. Useful for keeping the Figma source of truth in sync with ship… |
+| `figma-implement-design` | Translate Figma designs into production-ready code with 1:1 visual fidelity. Useful for handing off Figma frames straight to a frontend agent. |
+| `figma-use` | Run Figma Plugin API scripts for canvas writes, inspections, variables, and design-system work. Prerequisite for every other Figma skill in this ca… |
+| `flutter-animating-apps` | Implement animated effects, transitions, and motion in Flutter apps. Useful for native iOS/Android motion design. |
+| `frame-data-chart-nyt` | NYT-newsroom typography, staggered reveal animation, and editorial-grade charts (line, bar, or range band). |
+| `frame-flowchart-sticky` | SVG curve connectors, sticky-note nodes, and cursor interaction with a whiteboard-brainstorm feel. |
+| `frame-glitch-title` | Digital glitch, chromatic offset, and data-corruption title frame for video transitions or cyberpunk heroes. |
+| `frame-light-leak-cinema` | Film light leaks, grain, 16:9 letterbox, and large serif type for cinematic openings or chapter cards. |
+| `frame-liquid-bg-hero` | WebGL-style fluid displacement background with a quote overlay, suited to video intros, landing heroes, or posters. |
+| `frame-logo-outro` | Segmented logo assembly, glow bloom, and tagline reveal for video outros or brand closing frames. |
+| `frame-macos-notification` | Realistic macOS notification banner with app icon, title, and body, suited to video overlays or product teasers. |
+| `frontend-design` | Create distinctive, production-grade frontend interfaces with strong visual direction, polished typography, considered layout, and working HTML/CSS… |
+| `frontend-dev` | Full-stack frontend with cinematic animations, AI-generated media via MiniMax API, and generative art. Useful for hero pages and showcase sites. |
+| `frontend-skill` | Create visually strong landing pages, websites, and app UIs with restrained composition. OpenAI's production frontend playbook. |
+| `frontend-slides` | Generate animation-rich HTML presentations with visual style previews. Useful for online keynotes, embedded talks, and interactive briefs. |
+| `full-page-screenshot` | Capture full-page screenshots of web pages via Chrome DevTools Protocol with zero dependencies. Useful for portfolios, case studies, and audit repo… |
+| `gif-sticker-maker` | Convert photos into animated GIF stickers in Funko Pop / Pop Mart style via the MiniMax API. Useful for personalized chat stickers and avatar packs. |
+| `gpt-tasteskill` | Elite UX/UI & Advanced GSAP Motion Engineer. Enforces Python-driven true randomization for layout variance, strict AIDA page structure, wide editor… |
+| `gsap-core` | Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-red… |
+| `gsap-frameworks` | Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. Use when the user wants ani… |
+| `gsap-performance` | Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reduci… |
+| `gsap-plugins` | Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, S… |
+| `gsap-react` | Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when the user wants animation in React or Next.js, or asks about G… |
+| `gsap-scrolltrigger` | Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recommending scroll-based animatio… |
+| `gsap-timeline` | Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing keyframe… |
+| `gsap-utils` | Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.… |
+| `hand-drawn-diagrams` | Generate hand-drawn Excalidraw diagrams from a prompt — animated SVG, hosted edit link, and PNG export. Works with Claude Code, Codex, Gemini CLI,… |
+| `hatch-pet` | Create, repair, validate, preview, and package Codex-compatible animated pet spritesheets from character art, screenshots, generated images, or vis… |
+| `html-ppt-retro-quarterly-review` | Retro Quarterly Review presentation template in a bold blue + orange editorial language. Use when users ask for a high-impact quarterly review / ro… |
+| `huashu-art-motion` | 辅助艺术动画与解说任务：35 种艺术风格配方、9 种解说语法、分镜与确定性 Canvas 绘制工具。按宿主时间轴实现，素材与导出使用宿主能力。 |
+| `image-enhancer` | Improve image and screenshot quality by enhancing resolution, sharpness, and clarity for professional presentations and documentation. |
+| `image-to-code-skill` | Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply analyze th… |
+| `imagegen` | Generate and edit images using OpenAI's Image API for project assets — UI mockups, icons, illustrations, social cards, and visual references. |
+| `imagegen-frontend-mobile` | Elite mobile app image-generation skill for creating premium, app-native screen concepts and flows. Designed for iOS, Android, and cross-platform m… |
+| `imagegen-frontend-web` | Elite frontend image-direction skill for generating premium, conversion-aware website design references. CRITICAL OUTPUT RULE — generate ONE separa… |
+| `imagen` | Generate images using Google Gemini's image generation API for UI mockups, icons, illustrations, and visual assets. |
+| `impeccable-design-polish` | Follow-up design polish skill inspired by Impeccable. Use after a web or HTML artifact exists to audit, critique, polish, animate, harden, and prep… |
+| `library-curator` | Search the OD Library (the global asset registry) and apply matching assets into the current project mid-task. Use when the user asks to reuse an i… |
+| `login-flow` | Mobile login and authentication flow screens |
+| `marketing-psychology` | Apply psychological principles and behavioral science to copy and design. Useful for tightening hooks, framing, and pricing presentation. |
+| `minimalist-skill` | Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gradients, no heavy shadows. |
+| `minimax-docx` | Professional DOCX document creation and editing using OpenXML SDK. Useful for branded reports, polished proposals, and template-based authoring. |
+| `minimax-pdf` | Generate, fill, and reformat PDFs with a token-based design system and 15 cover styles. Useful for branded PDFs, e-guides, and reports. |
+| `mockup-device-3d` | Static iPhone and MacBook 3D-style showcase with real HTML embedded on screens, glass-lens refraction, and 360-degree turntable composition. |
+| `motion-design` | Apply motion craft to an active task: refine a brief, beat map, visual continuity, typography, pacing, and timeline implementation. Use when planni… |
+| `motion-lab` | 为当前网页或组件查找、选型和改造动效。包含 160 个案例的 HTML/CSS/JS、参数与中英文索引，覆盖基础、文字、交互和高级动效。 |
+| `nanobanana-ppt` | AI-powered PPT generation with document analysis and styled images via the NanoBanana stack. Combines image generation with structured deck output. |
+| `od-8-bit-orbit-video-template` | Hyperframes-based video template for retro pixel deck motion design. Use when users want a high-fidelity, multi-scene HTML-to-video composition wit… |
+| `od-next-media-inputs` | Prepare required media inputs within an existing OD Next plan. Reuse capability evidence, acquire and measure assets efficiently, and resolve async… |
+| `oil-motion` | 处理视频和序列帧，编译滚动、指针、拖动与状态驱动的网页动效；内含本地媒体处理脚本和运行时。新素材生成使用宿主工具。 |
+| `output-skill` | Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits cleanly. Ap… |
+| `paywall-upgrade-cro` | Design and optimize upgrade screens, paywalls, and upsell modals. Useful for SaaS conversion design and pricing-page experiments. |
+| `pdf` | Extract text, create PDFs, and handle forms. Useful for press releases, branded one-pagers, and printable design deliverables. |
+| `pixelbin-media` | Generate and edit images and videos with an 85+ API portfolio and build visually appealing website pages via Pixelbin. |
+| `plan-design-review` | Senior Designer review: rates each design dimension 0-10, explains what a 10 looks like, and flags AI Slop signals. Useful as a gate before merging… |
+| `platform-design` | 300+ design rules from Apple HIG, Material Design 3, and WCAG 2.2 for cross-platform apps. Useful when shipping a single design across iOS, Android… |
+| `poster-hero` | Vertical poster or Moments-style share image with strong visual impact. |
+| `ppt-keynote` | Apple Keynote-quality slides, one card per screen, with keyboard left/right navigation. |
+| `pptx` | Read, generate, and adjust PowerPoint slides, layouts, and templates. Useful for executive decks, training material, and product reviews. |
+| `pptx-generator` | Create and edit PowerPoint presentations from scratch with PptxGenJS — MiniMax's production-tested deck pipeline. |
+| `pptx-html-fidelity-audit` | Audit a python-pptx export against its source HTML deck, identify layout/content drift (footer overflow, cropped content, missing italic/em, lost s… |
+| `pr-feedback-quality-gate` | Safely track pull request feedback, resolve review comments or merge conflicts, validate fixes, and use a read-only cross-review before committing… |
+| `redesign-skill` | Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design standard… |
+| `reference-design-contract` | Turn vague taste, screenshots, URLs, product notes, or \"make it feel like this\" references into a grounded DESIGN.md plus an implementation hando… |
+| `release-notes-one-pager` | Release notes one-page HTML with highlights, Added, Fixed, Breaking changes, Known issues, and Upgrade note. Writes explicit \"None\" style section… |
+| `remotion` | Programmatic video creation with React. Useful for branded explainers, social cuts, dashboards-to-video, and reproducible motion graphics. |
+| `replicate` | Discover, compare, and run AI models using Replicate's API. Strong fit for image, audio, and video generation pipelines that swap models frequently. |
+| `research-decision-room` | Turn messy user research notes, interviews, support tickets, surveys, and product context into an evidence-backed decision room: a single HTML arti… |
+| `resume-modern` | Modern minimal resume, single A4 page, ready for print or PDF export. |
+| `review-animations` | Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approva… |
+| `screenshot` | Capture desktop, app windows, or pixel regions across OS platforms. Useful for marketing screenshots, design reviews, and bug reports. |
+| `screenshots-marketing` | Generate marketing screenshots with Playwright. Useful for landing-page hero shots, App Store screenshots, and changelog visuals. |
+| `shadcn-ui` | Build UI components with shadcn/ui. Pairs with the Stitch design loop to ship structured, accessible components quickly. |
+| `shader-dev` | GLSL shader techniques for ray marching, fluid simulation, particle systems, and procedural generation. Useful for hero visuals and motion stills. |
+| `slack-gif-creator` | Create animated GIFs optimized for Slack with validators for size constraints and composable animation primitives. |
+| `slides` | Create and edit .pptx presentation decks with PptxGenJS. Useful for sales decks, kickoff briefs, and design-system showcases. |
+| `social-reddit-card` | Realistic Reddit post card with vote rail and comment count, suited to video overlays or story sharing. |
+| `social-spotify-card` | Spotify Now Playing-style card with album art, progress bar, and playback controls, suited to video overlays or personal homepages. |
+| `social-x-post-card` | Realistic X post card with engagement metrics (likes, reposts, views), suited to video overlays or shareable image cards. |
+| `soft-skill` | Teaches the AI to design like a high-end agency. Defines the exact fonts, spacing, shadows, card structures, and animations that make a website fee… |
+| `sora` | Generate, remix, and manage short video clips via OpenAI's Sora API. Useful for cinematic shots, b-roll, and rapid concept video iteration. |
+| `speech` | Generate spoken audio from text using OpenAI's API with built-in voices. Useful for narrated explainers, lecture audio, and quick voiceover tracks. |
+| `stitch-loop` | Iterative design-to-code feedback loop. Critique → adjust → ship cycle for tightening visual fidelity between brief and built UI. |
+| `stitch-skill` | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards — strict t… |
+| `swiftui-design` | SwiftUI 前端设计 skill — anti AI-slop rules, design direction advisor, brand asset protocol, and five-dimension review. Works with Claude Code, Cursor,… |
+| `swiss-creative-mode-template` | Swiss-inspired creative-mode presentation template skill with bold editorial typography, high-contrast geometric cards, interactive slide navigatio… |
+| `swiss-user-research-video-template` | Swiss-style user-research narrative template in warm-paper editorial aesthetics. Use when users ask for a premium research deck or story-first live… |
+| `taste-skill` | Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships inte… |
+| `taste-skill-v1` | The original v1 taste-skill, preserved for projects depending on its exact behavior. The current default is `design-taste-frontend` (v2 experimenta… |
+| `theme-factory` | Apply professional font and color themes to artifacts including slides, docs, reports, and HTML landing pages. Ships 10 pre-set themes. |
+| `threejs` | Three.js skills for creating 3D elements and interactive experiences in the browser — scenes, materials, controls, and post-processing. |
+| `ui-animation` | Implement, review, and measure UI motion. Reconstruct easing, springs and gestures from a recording using bundled frame extraction, tracking and cu… |
+| `ui-skills` | Opinionated, evolving constraints to guide agents when building interfaces. Useful for keeping output coherent across many small UI pieces. |
+| `ui-ux-pro-max` | Catalog-only UI/UX Pro Max entry. The full upstream templates, data, and search workflow are not bundled in OpenDesign. |
+| `venice-audio-music` | Music generation queueing, retrieval, and completion endpoints via Venice.ai. Suited for jingles, background loops, and prototype scoring. |
+| `venice-audio-speech` | Text-to-speech models, voices, formats, and streaming via Venice.ai. Useful for narration, voiceover, and conversational agent voices. |
+| `venice-image-edit` | Image edits, upscaling, and background removal via the Venice.ai API. |
+| `venice-image-generate` | Image generation endpoints and available styles via the Venice.ai API. |
+| `venice-video` | Video generation and transcription workflows via the Venice.ai API. |
+| `vfx-text-cursor` | Cursor light trail, chromatic rays, and directional flares for word-by-word quote reveals in video intros. |
+| `video-downloader` | Download videos from YouTube and other platforms for offline viewing, editing, or archival with support for various formats and quality options. |
+| `video-hyperframes` | Hyperframes / Remotion-compatible continuous frame animation with autoplay support. |
+| `web-artifacts-builder` | Build complex claude.ai HTML artifacts with React and Tailwind. Anthropic's reference workflow for shipping rich, embeddable artifacts. |
+| `web-clone` | 网站复刻 / 克隆方法论。USE WHEN 用户说 复刻网站、克隆网站、clone website、抄个站、仿站、 照着这个站做一个、reproduce site、还原某个网页效果、把这个站搬下来改成我的、 复刻某个交互/WebGL/Canvas/Three.js 效果。提供「先拿真源码 →… |
+| `web-design-guidelines` | Review UI code for Web Interface Guidelines compliance by the Vercel engineering team. Covers layout, typography, color, motion, and accessibility… |
+| `weread-year-in-review-video-template` | WeRead-inspired HyperFrames video template for vertical annual reading reports, personal reading dashboards, book-note recaps, and shareable year-i… |
+| `wpds` | WordPress Design System. Apply WordPress's official design tokens, typography, and component patterns to themes and sites. |
+| `writing-guidelines` | Review docs/prose for Writing Guidelines compliance. Use when asked to \"review my docs\", \"check writing style\", \"audit prose\", \"review docs… |
+| `youtube-clipper` | YouTube clip generation and editing with automated workflows — pull source video, slice highlights, add captions, and export. |

@@ -1,0 +1,43 @@
+{
+  "name": "dsh-miemie-design",
+  "version": "0.3.1",
+  "description": "Miemie Design for DeepSeek Harness: a slash-invocable design skill that carries OpenDesign's library (169 skills, 152 design systems) as local files — no app, no daemon, no cloud.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./index.js",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mydouleur/dsh-miemie-design.git"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.3 <0.3.0",
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "manifestVersion": 1
+  },
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "THIRD-PARTY-NOTICES.md",
+    "LICENSE"
+  ]
+}
